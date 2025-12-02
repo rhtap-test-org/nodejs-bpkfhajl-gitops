@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-tssc/task-runner:1.8
+      - image: artifactory-docker-artifactory-jcr2.apps.rosa.rhtap-services.xmdt.p3.openshiftapps.com/rhtap/nodejs-bpkfhajl:c23d9853a4561fe39db015e2bc66bb8bc28cbe23@sha256:a1c2f71df9491db50c0ae3c472c7cca3eb92306891c042ef30af677d40d7e6c2
         name: container-image  
